@@ -2,7 +2,7 @@
 Tags: issue tracking, support tickets, customer service, project management, WordPress
 Requires at least: 6.2
 Tested up to: 6.7
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -19,6 +19,26 @@ A professional issue tracking plugin for WordPress to manage and prioritize cust
 * **User Access Control**: Manage permissions for different user roles.
 * **Email Notifications** 📧: Send customizable notifications to admins and users when tickets are created or updated.
 * **Comment System** 💬: Facilitate ticket discussions through a built-in commenting system.
+
+== WBugBoard PRO (Coming Soon) ==
+
+🚀 **Introducing WBugBoard PRO**  
+The advanced version of WBugBoard is coming soon! Take your support and issue tracking to the next level with these exclusive features:
+
+* **CSV/PDF Export System** 📁: Export your tickets and reports in CSV or PDF format for easier sharing and record-keeping.
+* **Advanced Search and Filters** 🔍: Quickly find tickets using multiple criteria, such as status, priority, and creation date.
+* **Backend Ticket Creation** 📝: Create and manage tickets directly from the WordPress backend for enhanced admin control.
+* **Mobile and Tablet Optimization** 📱: Fully responsive design with mobile and tablet-friendly ticket management.
+* **Resolution Time Tracker** ⏱️:  
+  - View the total resolution time for all tickets.  
+  - See the average resolution time per ticket.  
+  - Monitor live resolution time with a dynamic stopwatch for tickets in progress.  
+* **Deleted Tickets Management** 🗂️:  
+  - **Archive Deleted Tickets**: Automatically archive tickets deleted by the client for record-keeping.  
+  - **Visibility Control**: Toggle the visibility of deleted tickets directly in the dashboard.  
+* **File Attachments** 📎: Attach files to tickets for better communication and problem resolution.  
+
+Stay tuned for the release of WBugBoard PRO!
 
 == Installation ==
 
@@ -49,42 +69,31 @@ Only JPEG, PNG, and PDF file types are allowed for upload. Files are sanitized a
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: Minor bug fixes and performance improvements.
+
 = 1.0.0 =
 * 🎉 Initial release with ticket management, priority levels, email notifications, and role-based access control.
 
-== Upgrade Notice ==
-
-= 1.0.0 =
-First stable release of WBugBoard.
-
-== Developer Notes ==
-
-The plugin creates three database tables:
-1. **Tickets Table** (`wbbd_tickets`) - Stores ticket details (title, description, priority, status, etc.).
-2. **Comments Table** (`wbbd_comments`) - Stores comments associated with tickets.
-3. **Priorities Table** (`wbbd_priorities`) - Manages priority levels.
-
-== Security & Sanitization ==
-
-* **Nonce Verification** 🔑: All REST API requests require a nonce for verification.
-* **Sanitization** 🧼: All user inputs are sanitized before being stored.
-* **File Validation** 📂: File uploads are restricted to specific types, and file names are sanitized.
 
 == Custom Upload Directory ==
 
 Uploaded files are stored in `/wp-content/uploads/wbugboard/`. This directory is automatically created on plugin activation and deleted upon plugin deactivation.
 
-== Source Code ==
-
-The non-compressed source code for JavaScript and CSS files is available in the following directories:
-
-- JavaScript Source: `/src/api/`, `/src/apps/`, `/src/components/`, `/src/js/`
-- CSS Source: `/src/css/`
-
-The non-compressed source code is also available on our public repository:
-
-- GitHub Repository: [https://github.com/mizou1255/wbugboard](https://github.com/mizou1255/wbugboard)
-
 == Support ==
 
 For support, please use the [Support Forum](https://wordpress.org/support/plugin/wbugboard) or contact us at contact@melioze.com.
+
+== License ==
+
+WBugBoard is licensed under the GPLv2 or later. For more information, see [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html).
+
+== Contributing ==
+
+If you would like to contribute to the development of WBugBoard, please visit our [GitHub repository](https://github.com/mizou1255) and submit a pull request.
+
+== Credits ==
+
+* **Author:** Moez BETTOUMI
+* **Website:** [https://moezbettoumi.fr](https://moezbettoumi.fr)
+* **Donate:** [https://buymeacoffee.com/mizou1253](https://buymeacoffee.com/mizou1253)

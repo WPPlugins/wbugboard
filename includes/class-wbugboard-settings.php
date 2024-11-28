@@ -90,11 +90,11 @@ class WBugBoard_Settings
     public function get_settings()
     {
         $general_settings = get_option('wbbd_general_settings', [
-            'ticketLimit' => 5,
+            'activatePlugin' => true,
             'defaultStatus' => 'new',
             'maintenanceMode' => false,
-            'attachmentSizeLimit' => 5,
             'clientChangeStatus' => false,
+            'clientDeleteTicket' => false,
         ]);
 
         $email_settings = get_option('wbbd_email_settings', [
@@ -103,8 +103,8 @@ class WBugBoard_Settings
             'notificationEmail' => '',
             'subject' => __('Ticket Notification', 'wbugboard'),
             'body' => __('Here are the details of your ticket.', 'wbugboard'),
-            'adminNotifications' => true,
-            'userNotifications' => true,
+            'adminNotifications' => false,
+            'userNotifications' => false,
         ]);
 
         $settings = [

@@ -3,7 +3,7 @@
  * Plugin Name: WBugBoard
  * Description: A professional issue tracking and support ticket management plugin for WordPress. Easily manage and prioritize customer support tickets directly from your WordPress dashboard.
  * Plugin URI: https://wpit.melioze.com
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: MELIOZE.dev
  * Author URI: https://moezbettoumi.fr
  * Text Domain: wbugboard
@@ -26,7 +26,7 @@ final class WBugBoard
      *
      * @var string
      */
-    public $version = '1.0.0';
+    public $version = '1.0.1';
 
     /**
      * Minimum required PHP version

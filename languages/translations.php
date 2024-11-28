@@ -61,6 +61,7 @@ $translations = array(
     'settings_email_user' => __('Email for user', 'wbugboard'),
     'user_settings' => __('User settings', 'wbugboard'),
     'user_roles' => __('User roles', 'wbugboard'),
+    'user_roles_description' => __('Select the users who will see the tool on the FrontEnd', 'wbugboard'),
     'default_ticket_status' => __('Default ticket status', 'wbugboard'),
     'activate_maintenance_mode' => __('Activate Maintenance Mode (except for authorized user)', 'wbugboard'),
     'activate_plugin_front' => __('Activate Plugin in Frontend', 'wbugboard'),
